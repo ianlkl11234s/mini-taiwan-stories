@@ -32,6 +32,10 @@
 
 文字、圖表和資料紀錄都在這個 repo。地圖來自 [Mini Taiwan Pulse](https://github.com/ianlkl11234s/mini-taiwan-pulse)，它可以嵌入任何網頁。
 
+- **地圖是活的，後面還墊著一張圖。** 每張地圖都可以移動。海底地形那篇在地圖後面放了靜態圖片，載入時不會一片空白。見[地圖清單](articles/bathymetry/embeds.json)。
+- **地圖不會卡住捲動。** 你啟用之前，它們不會跟著手勢移動。
+- **數字可以重新計算。** 台鐵故事用到的查詢都存成 [SQL 檔](articles/01-tra/queries/)，和文章放在一起。
+
 資料夾結構和發布方式，請看[技術文件](docs/TECHNICAL.md)。
 
 ## 授權

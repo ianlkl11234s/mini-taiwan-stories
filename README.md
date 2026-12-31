@@ -34,6 +34,10 @@ These rules are part of our [writing guide](docs/editorial/ARTICLE_GUIDELINES.md
 
 The words, figures and data records are in this repository. The maps come from [Mini Taiwan Pulse](https://github.com/ianlkl11234s/mini-taiwan-pulse), which can be embedded in any web page.
 
+- **Maps are live, with a picture behind them.** Each map is a real, movable map. In the seabed story, a still picture sits behind it, so you see something while it loads. See the [map list](articles/bathymetry/embeds.json).
+- **Maps don't trap your scrolling.** They stay still until you turn them on.
+- **Numbers can be run again.** The queries behind the railway story are saved as [SQL files](articles/01-tra/queries/), next to the text.
+
 For folder structure and publishing, see the [technical guide](docs/TECHNICAL.md) (in Chinese).
 
 ## License
